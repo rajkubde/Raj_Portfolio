@@ -1,5 +1,3 @@
-# Raj_Portfolio
-
 # Raj Mahadeorao Kubde - Portfolio
 
 Professional portfolio website showcasing my education, skill set, and projects as a B.Tech Information Technology student.
